@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>隐私政策｜此刻 Moment</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf8f3;--outer:#efeee8;--panel:#f1eee6;--ink:#292e29;--muted:#585f57;--line:#dcded4;--accent:#34523e;font:100%/1.75 system-ui,"Microsoft YaHei",sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#202420;--outer:#171b18;--panel:#292d28;--ink:#f0eee6;--muted:#c0c7bc;--line:#444c43;--accent:#c4e2c8}}
+*{box-sizing:border-box}body{margin:0;background:var(--outer);color:var(--ink)}.page{max-width:52rem;min-height:100dvh;margin:auto;background:var(--paper);padding:0 clamp(1.1rem,5vw,3rem) 4rem}header{padding:1.2rem 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;align-items:center}header strong{font-size:1.1rem}header span,footer{color:var(--muted)}main{padding-top:2rem}h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.3}h2{font-size:1.2rem;margin:2rem 0 .65rem}p,li{font-size:1rem}ul{padding-left:1.35rem}li+li{margin-top:.35rem}.notice{background:var(--panel);padding:1rem 1.1rem;border-radius:1rem;border-left:.25rem solid var(--accent)}a{color:var(--accent)}.meta{color:var(--muted)}footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem;font-size:.9rem}
+</style>
+</head>
+<body><div class="page">
+<header><strong>此刻 <span>Moment</span></strong><a href="terms.html">用户协议</a></header>
+<main>
+<h1>隐私政策</h1>
+<p class="meta">版本日期：2026 年 12 月 4 日　适用对象：Moment 个人开发测试版本及拟开发的 Android 功能</p>
+<p class="notice">Moment 当前是个人开发测试中的身心记录原型。现有页面尚未接入华为 Health Service Kit，睡眠、心率、压力、心脏健康和情绪的自动读取均未实现。申请材料中的健康数据画面使用虚构演示数据；功能规划图不代表已经提供该功能。</p>
+<h2>1. 开发者与联系方式</h2>
+<p>Moment 由个人开发者杨诗盈维护，仅供开发者本人长期使用；应用暂不对外发布或商业化。隐私问题联系邮箱：<a href="mailto:834887662@qq.com">834887662@qq.com</a>。</p>
+<h2>2. 当前版本处理的数据</h2>
+<p>当前浏览器原型可由使用者主动输入睡眠时间、睡眠时长、身体感受、独白文字等记录，并在本机显示统计和回顾。原型中的咨询录音档案是演示元数据，目前不读取或上传真实录音。项目自带的展示样本均为虚构内容。</p>
+<p>当前原型不调用华为健康数据接口，不获取华为帐号的健康数据，也不请求心率、压力、心脏健康或情绪数据权限。</p>
+<h2>3. 拟申请的数据与用途</h2>
+<p>在取得华为开发者权限、完成 Android 功能开发且由本人在设备上逐项授权后，拟按实际可用权限读取以下数据；不申请写入华为运动健康数据的权限：</p>
+<ul>
+<li>睡眠：读取睡眠记录及实际提供的时间、时长、分期等字段，用于与手动记录对照、计算有效情况下的睡眠效率并显示趋势。</li>
+<li>心率：拟显示个人日常心率记录与时间趋势，不作异常诊断。</li>
+<li>压力：拟显示华为接口实际提供的压力值或等级，供个人回顾。</li>
+<li>心脏健康：拟展示设备和获批接口实际提供的相关记录，不作疾病判断、风险预测或治疗建议。</li>
+<li>情绪：拟展示获批接口实际提供的情绪记录，并与本人主动填写的记录并列回顾。</li>
+<li>一周历史数据：仅拟在首次授权后读取授权前一周内、已经单独获授权的数据类型，用于形成起始周的回顾；不因此扩大数据类型范围。</li>
+</ul>
+<p>上述范围仍取决于华为对个人开发者的开放等级、审核结果和设备实际产生的数据。某项权限未获批或未获本人授权时，Moment 不读取该项数据。未来正式功能应在授权前展示用途，并提供拒绝和撤销入口。</p>
+<p>拟接入的第三方 SDK 为“华为运动健康服务 SDK（Android 版）”，提供方为华为软件技术有限公司。按华为官方说明，SDK 服务可能处理经授权的运动健康信息、个人基本资料及设备来源信息；Moment 拟仅请求上文列出的数据范围，用于本人记录与趋势展示。授权流程可能关联启动 HMS Core 和华为运动健康 App。当前原型尚未集成该 SDK，也尚未发生上述 SDK 数据处理。接入前需再次核对所用 SDK 版本、实际数据类型及华为的<a href="https://developer.huawei.com/consumer/cn/doc/hmscore-guides/extended-sdk-privacy-statement-0000001663024660/">SDK 隐私声明</a>，并先征得适用的授权或同意。</p>
+<h2>4. 存储、传输与安全现状</h2>
+<p>当前本机 HTTP 原型把手动记录保存在运行该原型的电脑上的 <code>local-data/user-data.json</code>，该文件尚未加密；能读取该文件的本机用户或进程可能接触内容。该原型不应输入真实敏感健康资料。独立静态网页版本若被部署，记录计划保存在访问设备的浏览器 IndexedDB 中并使用应用内密码加密，但正式手机部署尚未完成，不能把该计划视为已验收的 Android 安全功能。</p>
+<p>后续 Android 原生版本计划使用本机加密存储，并将必要密钥交由系统安全机制保护；这部分尚未实现和验证。当前没有用于华为健康数据同步的服务端、访问令牌存储或自动上传功能。不会为了申请材料把真实健康记录、签名私钥或令牌放进公开网页。</p>
+<h2>5. 保留、删除与备份</h2>
+<p>当前本机原型的记录由使用者控制。可在应用内删除已提供删除入口的记录；若要删除本机原型全部记录，应先关闭预览服务，再删除本机 <code>local-data/user-data.json</code>。此前导出的备份文件需另行删除。浏览器静态版本若实际使用，清除该站点的浏览器数据会删除该设备上的站点记录；执行前应先检查是否需要保留加密备份。</p>
+<p>未来 Android 健康读取功能应提供删除本地导入记录和撤销授权入口。撤销华为授权后停止后续读取；已保存在本机的历史副本还需由使用者选择删除。上述 Android 操作目前尚未实现。</p>
+<h2>6. 用户权利</h2>
+<p>使用者可查看自己的记录、使用当前已有的加密备份导出功能，并请求更正或删除本人数据。未来健康读取功能启用后，可拒绝某项授权或在华为运动健康及 Moment 的相应入口撤销授权。若有政策或数据处理疑问，可通过上方待补充邮箱联系开发者。</p>
+<h2>7. 医疗用途说明与政策更新</h2>
+<p>Moment 仅用于个人记录和趋势回顾，不提供医疗诊断、风险筛查、治疗建议或紧急救助。出现健康问题时应咨询合格医疗专业人员。若功能、存储方式或对外发布状态发生变化，开发者应先更新本政策，再启用相应处理。</p>
+</main><footer>此刻 Moment · 个人开发测试阶段</footer>
+</div></body></html>
